@@ -27,10 +27,16 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Prepare static site
+        run: |
+          mkdir -p public
+          cp index.html .nojekyll public/
+          cp -R assets css js uhp-sps public/
+
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "."
+          path: "public"
 
       - name: Deploy
         id: deployment
