@@ -10,13 +10,23 @@
 ```
 .
 ├── index.html
-├── css/styles.css
+├── css/
+│   ├── styles.css
+│   └── uhp-sps.css
 ├── js/main.js
 ├── assets/images/   # 申請書・実験写真から選定した画像
+├── uhp-sps/         # 企業・研究機関向け UHP-SPS サイト
+│   ├── index.html
+│   ├── technology.html
+│   ├── applications.html
+│   └── contact.html
 └── README.md
 ```
 
 画像は `Study/draft` や実験図アーカイブから Web 用にリサイズした JPEG です。差し替えは `assets/images/` 内の同名ファイルを置き換えてください。
+
+ルートの `index.html` は学生・配属希望者向けの研究室案内です。企業・研究機関向けの超高圧SPS案内は `uhp-sps/` にあり、トップページの「企業・研究機関の方へ」から移動できます。
+UHP-SPSサイトの問い合わせは、岡山理科大学の技術相談受付フォームを `uhp-sps/contact.html` に埋め込んでいます。
 
 ## ローカル確認
 
@@ -56,5 +66,7 @@ git push -u origin main
 | 内容 | ファイル |
 | --- | --- |
 | 文章・連絡先・リンク | `index.html` |
+| UHP-SPSの技術・業績・問い合わせページ | `uhp-sps/` |
 | 色・余白・タイポグラフィ | `css/styles.css` |
+| UHP-SPSページ固有のスタイル | `css/uhp-sps.css` |
 | スクロール演出・メニュー | `js/main.js` |
