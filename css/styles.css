@@ -472,6 +472,10 @@ a:hover {
   background: #fff;
 }
 
+.visual-strip img.measurement-diagram {
+  aspect-ratio: 1074 / 553;
+}
+
 .inline-visual {
   margin: 1.5rem 0 0;
 }
@@ -747,7 +751,7 @@ a:hover {
   }
 
   .visual-strip {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.1rem;
   }
 
