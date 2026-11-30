@@ -435,6 +435,7 @@ a:hover {
 }
 
 .feature-visual {
+  max-width: 56rem; /* 例: 896px */
   margin: 0 0 2.5rem;
 }
 
