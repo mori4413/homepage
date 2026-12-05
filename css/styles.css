@@ -473,14 +473,6 @@ a:hover {
   background: #fff;
 }
 
-.visual-strip img.material-design-diagram {
-  aspect-ratio: 900 / 506;
-}
-
-.visual-strip img.measurement-diagram {
-  aspect-ratio: 1074 / 553;
-}
-
 .inline-visual {
   margin: 1.5rem 0 0;
 }

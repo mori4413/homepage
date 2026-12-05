@@ -85,6 +85,18 @@
   min-width: max-content;
 }
 
+.sps-digital-physical {
+  padding-top: 2.5rem;
+  border-bottom: 1px solid var(--line);
+  background: rgba(18, 26, 36, 0.28);
+}
+
+.sps-digital-physical img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .sps-page-hero {
   padding: calc(var(--header-h) + 5rem) 0 4rem;
   border-bottom: 1px solid var(--line);
