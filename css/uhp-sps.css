@@ -531,6 +531,21 @@
   scroll-margin-top: calc(var(--header-h) + 1rem);
 }
 
+.sps-consultation-visual {
+  padding-bottom: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.sps-consultation-figure {
+  max-width: 807px;
+  margin-inline: auto;
+}
+
+.sps-consultation-figure img {
+  max-height: none;
+  background: transparent;
+}
+
 .sps-google-form {
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.12);
