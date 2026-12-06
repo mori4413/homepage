@@ -19,6 +19,7 @@
 │   ├── index.html
 │   ├── technology.html
 │   ├── applications.html
+│   ├── social.html
 │   └── contact.html
 └── README.md
 ```
@@ -66,7 +67,7 @@ git push -u origin main
 | 内容 | ファイル |
 | --- | --- |
 | 文章・連絡先・リンク | `index.html` |
-| UHP-SPSの技術・業績・問い合わせページ | `uhp-sps/` |
+| UHP-SPSの技術・業績・社会実装・問い合わせページ | `uhp-sps/` |
 | 色・余白・タイポグラフィ | `css/styles.css` |
 | UHP-SPSページ固有のスタイル | `css/uhp-sps.css` |
 | スクロール演出・メニュー | `js/main.js` |
