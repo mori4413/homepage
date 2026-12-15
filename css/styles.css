@@ -825,12 +825,12 @@ a:hover {
 
 @media (min-width: 860px) {
   .seed-layout {
-    grid-template-columns: 1.05fr 0.95fr;
+    grid-template-columns: 0.8fr 1.2fr;
     gap: 3.5rem;
   }
 
   .seed-observation-grid {
-    grid-template-columns: 0.72fr 1.28fr;
+    grid-template-columns: 0.67fr 1.28fr;
     gap: 1.5rem;
   }
 
