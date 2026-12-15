@@ -434,6 +434,89 @@ a:hover {
     rgba(18, 26, 36, 0.35);
 }
 
+.seed-section {
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(700px 420px at 88% 18%, rgba(208, 137, 88, 0.13), transparent 65%),
+    linear-gradient(135deg, rgba(18, 26, 36, 0.92), rgba(18, 26, 36, 0.4));
+}
+
+.seed-layout {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.seed-main-visual,
+.seed-observation-grid figure {
+  margin: 0;
+}
+
+.seed-main-visual img,
+.seed-observation-grid img {
+  width: 100%;
+  height: auto;
+  background: #fff;
+  object-fit: contain;
+}
+
+.seed-main-visual figcaption,
+.seed-observation-grid figcaption {
+  margin-top: 0.7rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.seed-main-visual a {
+  color: var(--copper-soft);
+}
+
+.seed-copy p {
+  color: var(--muted);
+}
+
+.seed-copy strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.seed-check-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.seed-check-list li {
+  position: relative;
+  padding-left: 1.35rem;
+  color: var(--ink);
+}
+
+.seed-check-list li::before {
+  position: absolute;
+  left: 0;
+  color: var(--copper);
+  content: "—";
+}
+
+.seed-patent {
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+}
+
+.seed-patent a {
+  color: var(--copper-soft);
+}
+
+.seed-observation-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
 .feature-visual {
   max-width: 56rem; /* 例: 896px */
   margin: 0 0 2.5rem;
@@ -741,6 +824,16 @@ a:hover {
 }
 
 @media (min-width: 860px) {
+  .seed-layout {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 3.5rem;
+  }
+
+  .seed-observation-grid {
+    grid-template-columns: 0.72fr 1.28fr;
+    gap: 1.5rem;
+  }
+
   .spotlight-body {
     grid-template-columns: 1.15fr 0.85fr;
     gap: 3rem;
