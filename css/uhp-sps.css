@@ -422,6 +422,18 @@
   margin-bottom: 0.5rem;
 }
 
+.sps-seed-visuals {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.sps-seed-visuals .sps-figure img {
+  max-height: 17rem;
+  object-fit: contain;
+  background: #fff;
+}
+
 .sps-ip {
   border-top: 1px solid var(--line);
 }
@@ -678,6 +690,10 @@
 
   .sps-feature {
     grid-template-columns: 1.05fr 0.95fr;
+  }
+
+  .sps-seed-visuals {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .sps-fact-list div {
