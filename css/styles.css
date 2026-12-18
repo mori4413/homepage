@@ -830,7 +830,7 @@ a:hover {
   }
 
   .seed-observation-grid {
-    grid-template-columns: 0.67fr 1.28fr;
+    grid-template-columns: 0.7fr 1.28fr;
     gap: 1.5rem;
   }
 
