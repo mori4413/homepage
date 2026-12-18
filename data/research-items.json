@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "high-pressure-discussion-2026",
+      "type": "conference",
+      "date": {
+        "start": "2026-11-18",
+        "end": "2026-11-20",
+        "precision": "day"
+      },
+      "title": "第67回高圧討論会（岐阜市）",
+      "url": "technology.html#research-record",
+      "showInTopics": true,
+      "archives": ["research-record"],
+      "details": {
+        "presentations": [
+          "クランプ型超高圧SPS装置の開発",
+          "高温高圧処理によるムライトガラスの物性と構造",
+          "高圧SPS装置で合成したアンチモンドープしたマグネシウムシリサイドの熱安定性"
+        ]
+      }
+    },
+    {
+      "id": "jspm-autumn-2026",
+      "type": "conference",
+      "date": {
+        "start": "2026-10-27",
+        "end": "2026-10-29",
+        "precision": "day"
+      },
+      "title": "JSPM2026（秋季大会）（仙台）",
+      "url": "technology.html#research-record",
+      "showInTopics": true,
+      "archives": ["research-record"],
+      "details": {
+        "presentations": ["超高圧SPSによる高ダイヤモンド含有Cu複合材料の焼結"]
+      }
+    },
+    {
+      "id": "applied-physics-autumn-2026",
+      "type": "conference",
+      "date": {
+        "start": "2026-09-08",
+        "end": "2026-09-11",
+        "precision": "day"
+      },
+      "title": "第87回応用物理学会秋季学術講演会（札幌）",
+      "url": "technology.html#research-record",
+      "showInTopics": true,
+      "archives": ["research-record"],
+      "details": {
+        "presentations": ["超高圧SPSを用いた高Diamond含有Cu複合材料作製の予備検討"]
+      }
+    },
+    {
+      "id": "jspm-spring-2026",
+      "type": "conference",
+      "date": {
+        "start": "2026-05-26",
+        "end": "2026-05-28",
+        "precision": "day"
+      },
+      "title": "JSPM2026（春季大会）第137回講演大会（大阪）",
+      "url": "technology.html#research-record",
+      "showInTopics": true,
+      "archives": ["research-record"],
+      "details": {
+        "presentations": ["クランプ式高圧発生装置を組み合わせた超高圧SPS装置の開発"]
+      }
+    },
+    {
+      "id": "mrs-j-2025",
+      "type": "conference",
+      "date": {
+        "start": "2025-11-10",
+        "end": "2025-11-12",
+        "precision": "day"
+      },
+      "title": "招待講演 · MRS-J（北九州）",
+      "showInTopics": false,
+      "archives": ["research-record"],
+      "details": {
+        "presentations": [
+          "Effect of Pressure on Transparency Onset in Amorphous Silica by Spark Plasma Sintering — Y. Mori"
+        ]
+      }
+    },
+    {
+      "id": "airapt-2025",
+      "type": "conference",
+      "date": {
+        "start": "2025-09-28",
+        "end": "2025-10-03",
+        "precision": "day"
+      },
+      "title": "AIRAPT-2025（日本）",
+      "showInTopics": false,
+      "archives": ["research-record"],
+      "details": {
+        "presentations": [
+          "Reduction of the glass formation temperature of SiO2 using ultra-high-pressure SPS — Y. Mori, Y. Shuseki"
+        ]
+      }
+    },
+    {
+      "id": "apac-silicide-2025",
+      "type": "conference",
+      "date": {
+        "start": "2025-07-19",
+        "end": "2025-07-21",
+        "precision": "day"
+      },
+      "title": "APAC-Silicide（日本）",
+      "showInTopics": false,
+      "archives": ["research-record"],
+      "details": {
+        "presentations": [
+          "Development of High-Pressure SPS Equipment and High-Pressure Synthesis of Mg2Si and SiO2 — Y. Mori, Y. Shuseki"
+        ]
+      }
+    },
+    {
+      "id": "pr-next-generation-sps-patent-2025",
+      "type": "press-release",
+      "date": {
+        "start": "2025-03-28",
+        "precision": "day"
+      },
+      "title": "次世代高圧SPS装置に関する技術の特許出願",
+      "summary": "国内特許出願と発明に係る権利の移転についての発表。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000038.000140650.html",
+      "showInTopics": false,
+      "archives": ["press-releases"]
+    },
+    {
+      "id": "pr-joint-sps-research-2025",
+      "type": "press-release",
+      "date": {
+        "start": "2025-07-16",
+        "precision": "day"
+      },
+      "title": "岡山理科大学と次世代SPS装置の研究開発に着手",
+      "summary": "高圧SPS装置の基礎研究・共同研究開始について。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000060.000140650.html",
+      "showInTopics": false,
+      "archives": ["press-releases"]
+    },
+    {
+      "id": "pr-sake-lees-graphite-2025",
+      "type": "press-release",
+      "date": {
+        "start": "2025-07-17",
+        "precision": "day"
+      },
+      "title": "酒粕を原料としたグラファイトの試作",
+      "summary": "既存SPSを用いた素材変換の基礎検証について。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000061.000140650.html",
+      "showInTopics": false,
+      "archives": ["press-releases"]
+    },
+    {
+      "id": "pr-uhp-sps-development-2026",
+      "type": "press-release",
+      "date": {
+        "start": "2026-06-03",
+        "precision": "day"
+      },
+      "title": "10 GPa超を掲げる超高圧SPS装置の開発と材料合成",
+      "summary": "装置開発、SiO2のガラス化、学会発表に関する報告。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000118.000140650.html",
+      "showInTopics": true,
+      "archives": ["press-releases"]
+    },
+    {
+      "id": "pr-autonomous-experiment-patent-2026",
+      "type": "press-release",
+      "date": {
+        "start": "2026-06-18",
+        "precision": "day"
+      },
+      "title": "自律実験基盤に関する特許の共同出願",
+      "summary": "AIを用いた実験観察・判断・操作の連携技術について。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000120.000140650.html",
+      "showInTopics": true,
+      "archives": ["press-releases"]
+    },
+    {
+      "id": "pr-materials-informatics-patent-2026",
+      "type": "press-release",
+      "date": {
+        "start": "2026-06-19",
+        "precision": "day"
+      },
+      "title": "マテリアルズ・インフォマティクス探索システムに関する特許出願",
+      "summary": "装置の制約も踏まえた材料候補探索システムについて。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000119.000140650.html",
+      "showInTopics": true,
+      "archives": ["press-releases"]
+    },
+    {
+      "id": "pr-high-pressure-sintering-patent-2026",
+      "type": "press-release",
+      "date": {
+        "start": "2026-09-29",
+        "precision": "day"
+      },
+      "title": "GPa級高圧焼結装置と複合放熱部材の特許出願",
+      "summary": "汎用材料試験機への接続を想定した高圧焼結装置などについて。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000141.000140650.html",
+      "showInTopics": true,
+      "archives": ["press-releases"]
+    },
+    {
+      "id": "pr-cu-diamond-composite-2026",
+      "type": "press-release",
+      "date": {
+        "start": "2026-09-30",
+        "precision": "day"
+      },
+      "title": "Cu–ダイヤモンド複合材料の予備検討を学会発表",
+      "summary": "クランプ式UHP-SPSによる作製可能性の初期検討について。",
+      "url": "https://prtimes.jp/main/html/rd/p/000000155.000140650.html",
+      "showInTopics": true,
+      "archives": ["press-releases"]
+    },
+    {
+      "id": "sio2-bulk-glass-accepted-2026",
+      "type": "publication",
+      "date": {
+        "start": "2026-12-10",
+        "precision": "day"
+      },
+      "title": "Low-temperature synthesis of SiO2 bulk glass via high-pressure spark plasma sintering",
+      "summary": "アモルファスSiO2粉末のSPS焼結で、400 MPaの加圧により透明化温度が1050℃から750℃へ低下することを報告。",
+      "url": "https://doi.org/10.1111/ijag.70078",
+      "showInTopics": true,
+      "archives": ["research-record"],
+      "details": {
+        "publicationType": "journal-article",
+        "authors": ["Y. Shuseki", "Y. Mori", "T. Hirao", "A. Masuno"],
+        "venue": "International Journal of Applied Glass Science",
+        "status": "掲載決定"
+      }
+    },
+    {
+      "id": "uhp-sps-clamp-article-2026",
+      "type": "publication",
+      "date": {
+        "start": "2026-10-25",
+        "precision": "day"
+      },
+      "title": "超高圧材料研究をもっと身近に ―クランプ式超高圧SPS試作機の開発―",
+      "summary": "装置開発と現状、実験結果、本装置の有効性を紹介。",
+      "showInTopics": false,
+      "archives": ["research-record"],
+      "details": {
+        "publicationType": "commentary",
+        "authors": ["森 嘉久", "鈴木 健吾"],
+        "venue": "Jpn. New Diamond Forum, 163号, vol.42, No.4, pp.59–60"
+      }
+    },
+    {
+      "id": "uhp-sps-sintering-book-2024",
+      "type": "publication",
+      "date": {
+        "start": "2024-02-29",
+        "precision": "day"
+      },
+      "title": "超高圧SPS焼結装置の開発",
+      "summary": "焼結技術と高圧プロセスの融合について、理論と実装例を解説。",
+      "showInTopics": false,
+      "archives": ["research-record"],
+      "details": {
+        "publicationType": "book-chapter",
+        "authors": ["森 嘉久"],
+        "venue": "『セラミックス・金属の焼結プロセスと高圧技術』（技術情報協会）",
+        "pages": "175–189"
+      }
+    },
+    {
+      "id": "psi-gap-step1-selected-2025",
+      "type": "news",
+      "date": {
+        "start": "2025-11-01",
+        "precision": "day"
+      },
+      "title": "PSI・GAPファンド支援プログラム ステップ1",
+      "summary": "挑戦的材料合成を加速する次世代SPS装置の実装と事業化に取り組みます。",
+      "url": "https://psi-ecosystem.net/2025GAP-1",
+      "showInTopics": false,
+      "showInMilestones": true,
+      "archives": [],
+      "details": {
+        "program": "スタートアップ・エコシステム共創プログラム",
+        "researchTheme": "挑戦的材料合成を加速する次世代SPS装置の実装と事業化",
+        "period": "2025年11月–2026年10月",
+        "funding": "500万円",
+        "projectImageUrl": "https://storage.googleapis.com/studio-cms-assets/projects/G3qb9PnNOJ/s-2573x1819_v-frms_webp_7279fd52-4798-483c-a6b6-c726144f3cfe.jpg"
+      }
+    },
+    {
+      "id": "mobile-high-pressure-observation-patent",
+      "type": "patent",
+      "date": {
+        "start": "2010-03-19",
+        "precision": "day"
+      },
+      "title": "移動式の簡易高圧環境観察装置",
+      "showInTopics": false,
+      "archives": ["research-record"],
+      "details": {
+        "inventors": ["森 嘉久"],
+        "rightsHolders": ["株式会社シンテック"],
+        "applicationNumber": "特願2009-192698",
+        "applicationDate": "2009-08-24",
+        "patentNumber": "特許第4474604号",
+        "registrationDate": "2010-03-19",
+        "publicationNumber": "特開2011-043445",
+        "publicationDate": "2011-03-03",
+        "links": [
+          {
+            "label": "登録特許情報（researchmap）",
+            "url": "https://researchmap.jp/Yoshihisa_M/industrial_property_rights/5227513"
+          },
+          {
+            "label": "公開特許情報（researchmap）",
+            "url": "https://researchmap.jp/Yoshihisa_M/industrial_property_rights/5227514"
+          }
+        ]
+      }
+    },
+    {
+      "id": "uhp-sps-anvil-cell-patent-application",
+      "type": "patent",
+      "date": {
+        "start": "2025-03-21",
+        "precision": "day"
+      },
+      "title": "アンビルセル、高圧発生装置、高圧焼結装置、放電プラズマ焼結装置及び放電プラズマ焼結方法",
+      "showInTopics": false,
+      "showInMilestones": true,
+      "archives": ["research-record"],
+      "details": {
+        "inventors": ["森 嘉久", "福田 隆登", "鈴木 健吾"],
+        "applicationNumber": "特願2025-047240",
+        "applicationDate": "2025-03-21",
+        "pctApplicationNumber": "PCT/JP2026/010269",
+        "pctApplicationDate": "2026-03-17",
+        "pctApplicants": ["スペースシードホールディングス株式会社", "森 嘉久"],
+        "status": "国内出願・PCT国際出願",
+        "note": "いずれも出願情報であり、特許登録済みを示すものではありません。",
+        "links": [
+          {
+            "label": "国内出願に関する公表情報",
+            "url": "https://prtimes.jp/main/html/rd/p/000000038.000140650.html"
+          }
+        ]
+      }
+    }
+  ]
+}

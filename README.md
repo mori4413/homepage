@@ -14,6 +14,8 @@
 │   ├── styles.css
 │   └── uhp-sps.css
 ├── js/main.js
+├── data/research-items.json
+├── scripts/build_research_pages.py
 ├── assets/images/   # 申請書・実験写真から選定した画像
 ├── uhp-sps/         # 企業・研究機関向け UHP-SPS サイト
 │   ├── index.html
@@ -28,6 +30,17 @@
 
 ルートの `index.html` は学生・配属希望者向けの研究室案内です。企業・研究機関向けの超高圧SPS案内は `uhp-sps/` にあり、トップページの「企業・研究機関の方へ」から移動できます。
 UHP-SPSサイトの問い合わせは、岡山理科大学の技術相談受付フォームを `uhp-sps/contact.html` に埋め込んでいます。
+
+## 研究トピックス・業績データの更新
+
+最近のトピックス、研究業績、プレスリリース、研究開発マイルストーンは `data/research-items.json` を編集してください。
+変更後、リポジトリのルートで次を実行すると、対応するHTMLセクションが再生成されます。
+
+```bash
+python3 scripts/build_research_pages.py
+```
+
+生成対象のHTML部分は手で編集せず、JSONを更新してから生成スクリプトを実行してください。
 
 ## ローカル確認
 
