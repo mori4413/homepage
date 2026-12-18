@@ -2,6 +2,32 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "pr-JSHP-2026",
+      "type": "press-release",
+      "date": {
+        "start": "2026-12-08",
+        "precision": "day"
+      },
+      "title": "「既存の放電プラズマ焼結（SPS）装置で「GPa級の圧力下の通電加熱」を",
+      "summary": "― 岡山理科大学 森嘉久教授らとクランプ型超高圧SPS装置の開発を第67回高圧討論会で発表しました",
+      "url": "https://prtimes.com/main/html/rd/p/000000168.000140650.html",
+      "showInTopics": true,
+      "archives": ["press-releases"]
+    },
+    {
+      "id": "pr-NEW_DIAMOND-2026",
+      "type": "press-release",
+      "date": {
+        "start": "2026-12-07",
+        "precision": "day"
+      },
+      "title": "「超高圧材料研究をもっと身近に」― 岡山理科大学 森嘉久教授との共著で、クランプ式超高圧SPS試作機の開発を機関誌「NEW DIAMOND」に寄稿",
+      "summary": "機関誌「NEW DIAMOND」第163号（2026年10月25日発行）に掲載された共著記事を紹介。約3 GPa級の圧力発生と、500℃でのSiO2ガラス化について報告しています。",
+      "url": "https://prtimes.com/main/html/rd/p/000000167.000140650.html",
+      "showInTopics": true,
+      "archives": ["press-releases"]
+    },
+    {
       "id": "high-pressure-discussion-2026",
       "type": "conference",
       "date": {
