@@ -400,6 +400,7 @@ def render_press_releases(items):
             and "press-releases" in item["archives"]
         ),
         key=sort_key,
+        reverse=True,
     )
     return "\n".join(render_press_release(item) for item in releases)
 
