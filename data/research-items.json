@@ -163,8 +163,8 @@
         "end": "2025-10-03",
         "precision": "day"
       },
-      "title": "AIRAPT-2025（日本）",
-      "titleEn": "AIRAPT-2025 (Japan)",
+      "title": "AIRAPT-2025（日本, 松山）",
+      "titleEn": "AIRAPT-2025 (Japan, Matsuyama)",
       "showInTopics": false,
       "archives": [
         "research-record"
@@ -183,8 +183,8 @@
         "end": "2025-07-21",
         "precision": "day"
       },
-      "title": "APAC-Silicide（日本）",
-      "titleEn": "APAC-Silicide (Japan)",
+      "title": "APAC-Silicide（日本,仙台）",
+      "titleEn": "APAC-Silicide (Japan, Sendai)",
       "showInTopics": false,
       "archives": [
         "research-record"
