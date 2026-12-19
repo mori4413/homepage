@@ -27,8 +27,8 @@
       },
       "title": "「超高圧材料研究をもっと身近に」― 岡山理科大学 森嘉久教授との共著で、クランプ式超高圧SPS試作機の開発を機関誌「NEW DIAMOND」に寄稿",
       "titleEn": "Making ultra-high-pressure materials research more accessible: an article on a clamp-type UHP-SPS prototype in NEW DIAMOND, co-authored with Professor Yoshihisa Mori",
-      "summary": "機関誌「NEW DIAMOND」第163号（2026年10月25日発行）に掲載された共著記事を紹介。約3 GPa級の圧力発生と、500℃でのSiO2ガラス化について報告しています。",
-      "summaryEn": "The article in NEW DIAMOND, No. 163 (October 25, 2026), reports pressure generation of approximately 3 GPa and vitrification of SiO2 at 500°C.",
+      "summary": "機関誌「NEW DIAMOND」第163号（2026年10月25日発行）に掲載された共著記事を紹介。約3 GPa級の圧力発生と、500℃でのSiO<sub>2</sub>ガラス化について報告しています。",
+      "summaryEn": "The article in NEW DIAMOND, No. 163 (October 25, 2026), reports pressure generation of approximately 3 GPa and vitrification of SiO<sub>2</sub> at 500°C.",
       "url": "https://prtimes.com/main/html/rd/p/000000167.000140650.html",
       "showInTopics": true,
       "archives": [
@@ -171,7 +171,7 @@
       ],
       "details": {
         "presentations": [
-          "Reduction of the glass formation temperature of SiO2 using ultra-high-pressure SPS — Y. Mori, Y. Shuseki"
+          "Reduction of the glass formation temperature of SiO<sub>2</sub> using ultra-high-pressure SPS — Y. Mori, Y. Shuseki"
         ]
       }
     },
@@ -191,7 +191,7 @@
       ],
       "details": {
         "presentations": [
-          "Development of High-Pressure SPS Equipment and High-Pressure Synthesis of Mg2Si and SiO2 — Y. Mori, Y. Shuseki"
+          "Development of High-Pressure SPS Equipment and High-Pressure Synthesis of Mg<sub>2</sub>Si and SiO<sub>2</sub> — Y. Mori, Y. Shuseki"
         ]
       }
     },
@@ -255,8 +255,8 @@
       },
       "title": "10 GPa超を掲げる超高圧SPS装置の開発と材料合成",
       "titleEn": "Development of UHP-SPS equipment targeting pressures above 10 GPa and materials synthesis",
-      "summary": "装置開発、SiO2のガラス化、学会発表に関する報告。",
-      "summaryEn": "Report on equipment development, SiO2 vitrification, and conference presentations.",
+      "summary": "装置開発、SiO<sub>2</sub>のガラス化、学会発表に関する報告。",
+      "summaryEn": "Report on equipment development, SiO<sub>2</sub> vitrification, and conference presentations.",
       "url": "https://prtimes.jp/main/html/rd/p/000000118.000140650.html",
       "showInTopics": true,
       "archives": [
@@ -332,15 +332,15 @@
       ]
     },
     {
-      "id": "sio2-bulk-glass-accepted-2026",
+      "id": "SiO<sub>2</sub>-bulk-glass-accepted-2026",
       "type": "publication",
       "date": {
         "start": "2026-12-10",
         "precision": "day"
       },
-      "title": "Low-temperature synthesis of SiO2 bulk glass via high-pressure spark plasma sintering",
-      "summary": "アモルファスSiO2粉末のSPS焼結で、400 MPaの加圧により透明化温度が1050℃から750℃へ低下することを報告。",
-      "summaryEn": "In SPS of amorphous SiO2 powder, applying a pressure of 400 MPa reduced the transparency onset temperature from 1050°C to 750°C.",
+      "title": "Low-temperature synthesis of SiO<sub>2</sub> bulk glass via high-pressure spark plasma sintering",
+      "summary": "アモルファスSiO<sub>2</sub>粉末のSPS焼結で、400 MPaの加圧により透明化温度が1050℃から750℃へ低下することを報告。",
+      "summaryEn": "In SPS of amorphous SiO<sub>2</sub> powder, applying a pressure of 400 MPa reduced the transparency onset temperature from 1050°C to 750°C.",
       "url": "https://doi.org/10.1111/ijag.70078",
       "showInTopics": true,
       "archives": [

@@ -13,9 +13,17 @@ DATA_PATH = ROOT / "data" / "research-items.json"
 TOPIC_LIMIT = 5
 
 
+# def escape(value):
+#     return html.escape(str(value), quote=True)
 def escape(value):
-    return html.escape(str(value), quote=True)
+    text = html.escape(str(value), quote=True)
 
+    # Allow subscript and superscript tags
+    for tag in ("sub", "sup"):
+        text = text.replace(f"&lt;{tag}&gt;", f"<{tag}>")
+        text = text.replace(f"&lt;/{tag}&gt;", f"</{tag}>")
+
+    return text
 
 def validate_items(data):
     if data.get("schemaVersion") != 1 or not isinstance(data.get("items"), list):
