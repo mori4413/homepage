@@ -332,15 +332,15 @@
       ]
     },
     {
-      "id": "SiO<sub>2</sub>-bulk-glass-accepted-2026",
+      "id": "sio2-bulk-glass-2026",
       "type": "publication",
       "date": {
-        "start": "2026-12-10",
+        "start": "2026-12-06",
         "precision": "day"
       },
-      "title": "Low-temperature synthesis of SiO<sub>2</sub> bulk glass via high-pressure spark plasma sintering",
-      "summary": "アモルファスSiO<sub>2</sub>粉末のSPS焼結で、400 MPaの加圧により透明化温度が1050℃から750℃へ低下することを報告。",
-      "summaryEn": "In SPS of amorphous SiO<sub>2</sub> powder, applying a pressure of 400 MPa reduced the transparency onset temperature from 1050°C to 750°C.",
+      "title": "Low-Temperature Synthesis of SiO<sub>2</sub> Bulk Glass via High-Pressure Spark Plasma Sintering",
+      "summary": "アモルファスSiO<sub>2</sub>粉末のSPS焼結で、400 MPaの加圧により透明化温度が1050 °Cから750 °Cへ低下することを報告。",
+      "summaryEn": "In SPS of amorphous SiO<sub>2</sub> powder, applying a pressure of 400 MPa reduced the transparency onset temperature from 1050 °C to 750 °C.",
       "url": "https://doi.org/10.1111/ijag.70078",
       "showInTopics": true,
       "archives": [
@@ -351,12 +351,12 @@
         "authors": [
           "Y. Shuseki",
           "Y. Mori",
-          "T. Hirao",
+          "T. Hirano",
           "A. Masuno"
         ],
-        "venue": "International Journal of Applied Glass Science",
-        "status": "掲載決定",
-        "statusEn": "Accepted for publication"
+        "venue": "International Journal of Applied Glass Science, 18, e70078",
+        "status": "掲載済み",
+        "statusEn": "Published"
       }
     },
     {
