@@ -9,10 +9,14 @@
         "precision": "day"
       },
       "title": "「既存の放電プラズマ焼結（SPS）装置で「GPa級の圧力下の通電加熱」を",
+      "titleEn": "Electrical heating under GPa-class pressures using existing spark plasma sintering (SPS) systems",
       "summary": "― 岡山理科大学 森嘉久教授らとクランプ型超高圧SPS装置の開発を第67回高圧討論会で発表しました",
+      "summaryEn": "Development of a clamp-type UHP-SPS system was presented at the 67th High Pressure Conference of Japan in collaboration with Professor Yoshihisa Mori of Okayama University of Science.",
       "url": "https://prtimes.com/main/html/rd/p/000000168.000140650.html",
       "showInTopics": true,
-      "archives": ["press-releases"]
+      "archives": [
+        "press-releases"
+      ]
     },
     {
       "id": "pr-NEW_DIAMOND-2026",
@@ -22,10 +26,14 @@
         "precision": "day"
       },
       "title": "「超高圧材料研究をもっと身近に」― 岡山理科大学 森嘉久教授との共著で、クランプ式超高圧SPS試作機の開発を機関誌「NEW DIAMOND」に寄稿",
+      "titleEn": "Making ultra-high-pressure materials research more accessible: an article on a clamp-type UHP-SPS prototype in NEW DIAMOND, co-authored with Professor Yoshihisa Mori",
       "summary": "機関誌「NEW DIAMOND」第163号（2026年10月25日発行）に掲載された共著記事を紹介。約3 GPa級の圧力発生と、500℃でのSiO2ガラス化について報告しています。",
+      "summaryEn": "The article in NEW DIAMOND, No. 163 (October 25, 2026), reports pressure generation of approximately 3 GPa and vitrification of SiO2 at 500°C.",
       "url": "https://prtimes.com/main/html/rd/p/000000167.000140650.html",
       "showInTopics": true,
-      "archives": ["press-releases"]
+      "archives": [
+        "press-releases"
+      ]
     },
     {
       "id": "high-pressure-discussion-2026",
@@ -36,14 +44,22 @@
         "precision": "day"
       },
       "title": "第67回高圧討論会（岐阜市）",
+      "titleEn": "67th High Pressure Conference of Japan (Gifu)",
       "url": "technology.html#research-record",
       "showInTopics": true,
-      "archives": ["research-record"],
+      "archives": [
+        "research-record"
+      ],
       "details": {
         "presentations": [
           "クランプ型超高圧SPS装置の開発",
           "高温高圧処理によるムライトガラスの物性と構造",
           "高圧SPS装置で合成したアンチモンドープしたマグネシウムシリサイドの熱安定性"
+        ],
+        "presentationsEn": [
+          "Development of a clamp-type ultra-high-pressure SPS system",
+          "Physical properties and structure of mullite glass subjected to high-temperature and high-pressure treatment",
+          "Thermal stability of antimony-doped magnesium silicide synthesized using high-pressure SPS"
         ]
       }
     },
@@ -56,11 +72,19 @@
         "precision": "day"
       },
       "title": "JSPM2026（秋季大会）（仙台）",
+      "titleEn": "JSPM Autumn Meeting 2026 (Sendai)",
       "url": "technology.html#research-record",
       "showInTopics": true,
-      "archives": ["research-record"],
+      "archives": [
+        "research-record"
+      ],
       "details": {
-        "presentations": ["超高圧SPSによる高ダイヤモンド含有Cu複合材料の焼結"]
+        "presentations": [
+          "超高圧SPSによる高ダイヤモンド含有Cu複合材料の焼結"
+        ],
+        "presentationsEn": [
+          "Sintering of copper composites with high diamond content using UHP-SPS"
+        ]
       }
     },
     {
@@ -72,11 +96,19 @@
         "precision": "day"
       },
       "title": "第87回応用物理学会秋季学術講演会（札幌）",
+      "titleEn": "87th JSAP Autumn Meeting (Sapporo)",
       "url": "technology.html#research-record",
       "showInTopics": true,
-      "archives": ["research-record"],
+      "archives": [
+        "research-record"
+      ],
       "details": {
-        "presentations": ["超高圧SPSを用いた高Diamond含有Cu複合材料作製の予備検討"]
+        "presentations": [
+          "超高圧SPSを用いた高Diamond含有Cu複合材料作製の予備検討"
+        ],
+        "presentationsEn": [
+          "Preliminary investigation of the fabrication of copper composites with high diamond content using UHP-SPS"
+        ]
       }
     },
     {
@@ -88,11 +120,19 @@
         "precision": "day"
       },
       "title": "JSPM2026（春季大会）第137回講演大会（大阪）",
+      "titleEn": "137th JSPM Meeting, Spring 2026 (Osaka)",
       "url": "technology.html#research-record",
       "showInTopics": true,
-      "archives": ["research-record"],
+      "archives": [
+        "research-record"
+      ],
       "details": {
-        "presentations": ["クランプ式高圧発生装置を組み合わせた超高圧SPS装置の開発"]
+        "presentations": [
+          "クランプ式高圧発生装置を組み合わせた超高圧SPS装置の開発"
+        ],
+        "presentationsEn": [
+          "Development of an ultra-high-pressure SPS system incorporating a clamp-type pressure-generating device"
+        ]
       }
     },
     {
@@ -104,8 +144,11 @@
         "precision": "day"
       },
       "title": "招待講演 · MRS-J（北九州）",
+      "titleEn": "Invited talk · MRS-J (Kitakyushu)",
       "showInTopics": false,
-      "archives": ["research-record"],
+      "archives": [
+        "research-record"
+      ],
       "details": {
         "presentations": [
           "Effect of Pressure on Transparency Onset in Amorphous Silica by Spark Plasma Sintering — Y. Mori"
@@ -121,8 +164,11 @@
         "precision": "day"
       },
       "title": "AIRAPT-2025（日本）",
+      "titleEn": "AIRAPT-2025 (Japan)",
       "showInTopics": false,
-      "archives": ["research-record"],
+      "archives": [
+        "research-record"
+      ],
       "details": {
         "presentations": [
           "Reduction of the glass formation temperature of SiO2 using ultra-high-pressure SPS — Y. Mori, Y. Shuseki"
@@ -138,8 +184,11 @@
         "precision": "day"
       },
       "title": "APAC-Silicide（日本）",
+      "titleEn": "APAC-Silicide (Japan)",
       "showInTopics": false,
-      "archives": ["research-record"],
+      "archives": [
+        "research-record"
+      ],
       "details": {
         "presentations": [
           "Development of High-Pressure SPS Equipment and High-Pressure Synthesis of Mg2Si and SiO2 — Y. Mori, Y. Shuseki"
@@ -154,10 +203,14 @@
         "precision": "day"
       },
       "title": "次世代高圧SPS装置に関する技術の特許出願",
+      "titleEn": "Patent application for next-generation high-pressure SPS technology",
       "summary": "国内特許出願と発明に係る権利の移転についての発表。",
+      "summaryEn": "Announcement of a Japanese patent application and transfer of rights relating to the invention.",
       "url": "https://prtimes.jp/main/html/rd/p/000000038.000140650.html",
       "showInTopics": false,
-      "archives": ["press-releases"]
+      "archives": [
+        "press-releases"
+      ]
     },
     {
       "id": "pr-joint-sps-research-2025",
@@ -167,10 +220,14 @@
         "precision": "day"
       },
       "title": "岡山理科大学と次世代SPS装置の研究開発に着手",
+      "titleEn": "Launch of research and development on next-generation SPS systems with Okayama University of Science",
       "summary": "高圧SPS装置の基礎研究・共同研究開始について。",
+      "summaryEn": "Launch of fundamental and collaborative research on high-pressure SPS systems.",
       "url": "https://prtimes.jp/main/html/rd/p/000000060.000140650.html",
       "showInTopics": false,
-      "archives": ["press-releases"]
+      "archives": [
+        "press-releases"
+      ]
     },
     {
       "id": "pr-sake-lees-graphite-2025",
@@ -180,10 +237,14 @@
         "precision": "day"
       },
       "title": "酒粕を原料としたグラファイトの試作",
+      "titleEn": "Experimental production of graphite from sake lees",
       "summary": "既存SPSを用いた素材変換の基礎検証について。",
+      "summaryEn": "Preliminary investigation of material conversion using an existing SPS system.",
       "url": "https://prtimes.jp/main/html/rd/p/000000061.000140650.html",
       "showInTopics": false,
-      "archives": ["press-releases"]
+      "archives": [
+        "press-releases"
+      ]
     },
     {
       "id": "pr-uhp-sps-development-2026",
@@ -193,10 +254,14 @@
         "precision": "day"
       },
       "title": "10 GPa超を掲げる超高圧SPS装置の開発と材料合成",
+      "titleEn": "Development of UHP-SPS equipment targeting pressures above 10 GPa and materials synthesis",
       "summary": "装置開発、SiO2のガラス化、学会発表に関する報告。",
+      "summaryEn": "Report on equipment development, SiO2 vitrification, and conference presentations.",
       "url": "https://prtimes.jp/main/html/rd/p/000000118.000140650.html",
       "showInTopics": true,
-      "archives": ["press-releases"]
+      "archives": [
+        "press-releases"
+      ]
     },
     {
       "id": "pr-autonomous-experiment-patent-2026",
@@ -206,10 +271,14 @@
         "precision": "day"
       },
       "title": "自律実験基盤に関する特許の共同出願",
+      "titleEn": "Joint patent application for an autonomous experimentation platform",
       "summary": "AIを用いた実験観察・判断・操作の連携技術について。",
+      "summaryEn": "Technology integrating experimental observation, decision-making, and operation using AI.",
       "url": "https://prtimes.jp/main/html/rd/p/000000120.000140650.html",
       "showInTopics": true,
-      "archives": ["press-releases"]
+      "archives": [
+        "press-releases"
+      ]
     },
     {
       "id": "pr-materials-informatics-patent-2026",
@@ -219,10 +288,14 @@
         "precision": "day"
       },
       "title": "マテリアルズ・インフォマティクス探索システムに関する特許出願",
+      "titleEn": "Patent application for a materials informatics exploration system",
       "summary": "装置の制約も踏まえた材料候補探索システムについて。",
+      "summaryEn": "A system for exploring candidate materials while accounting for equipment constraints.",
       "url": "https://prtimes.jp/main/html/rd/p/000000119.000140650.html",
       "showInTopics": true,
-      "archives": ["press-releases"]
+      "archives": [
+        "press-releases"
+      ]
     },
     {
       "id": "pr-high-pressure-sintering-patent-2026",
@@ -232,10 +305,14 @@
         "precision": "day"
       },
       "title": "GPa級高圧焼結装置と複合放熱部材の特許出願",
+      "titleEn": "Patent application for GPa-class high-pressure sintering equipment and composite heat-dissipation components",
       "summary": "汎用材料試験機への接続を想定した高圧焼結装置などについて。",
+      "summaryEn": "High-pressure sintering equipment designed for integration with general-purpose materials testing machines, among other developments.",
       "url": "https://prtimes.jp/main/html/rd/p/000000141.000140650.html",
       "showInTopics": true,
-      "archives": ["press-releases"]
+      "archives": [
+        "press-releases"
+      ]
     },
     {
       "id": "pr-cu-diamond-composite-2026",
@@ -245,10 +322,14 @@
         "precision": "day"
       },
       "title": "Cu–ダイヤモンド複合材料の予備検討を学会発表",
+      "titleEn": "Conference presentation on preliminary studies of Cu–diamond composites",
       "summary": "クランプ式UHP-SPSによる作製可能性の初期検討について。",
+      "summaryEn": "Initial investigation of the feasibility of fabrication using clamp-type UHP-SPS.",
       "url": "https://prtimes.jp/main/html/rd/p/000000155.000140650.html",
       "showInTopics": true,
-      "archives": ["press-releases"]
+      "archives": [
+        "press-releases"
+      ]
     },
     {
       "id": "sio2-bulk-glass-accepted-2026",
@@ -259,14 +340,23 @@
       },
       "title": "Low-temperature synthesis of SiO2 bulk glass via high-pressure spark plasma sintering",
       "summary": "アモルファスSiO2粉末のSPS焼結で、400 MPaの加圧により透明化温度が1050℃から750℃へ低下することを報告。",
+      "summaryEn": "In SPS of amorphous SiO2 powder, applying a pressure of 400 MPa reduced the transparency onset temperature from 1050°C to 750°C.",
       "url": "https://doi.org/10.1111/ijag.70078",
       "showInTopics": true,
-      "archives": ["research-record"],
+      "archives": [
+        "research-record"
+      ],
       "details": {
         "publicationType": "journal-article",
-        "authors": ["Y. Shuseki", "Y. Mori", "T. Hirao", "A. Masuno"],
+        "authors": [
+          "Y. Shuseki",
+          "Y. Mori",
+          "T. Hirao",
+          "A. Masuno"
+        ],
         "venue": "International Journal of Applied Glass Science",
-        "status": "掲載決定"
+        "status": "掲載決定",
+        "statusEn": "Accepted for publication"
       }
     },
     {
@@ -277,13 +367,25 @@
         "precision": "day"
       },
       "title": "超高圧材料研究をもっと身近に ―クランプ式超高圧SPS試作機の開発―",
+      "titleEn": "Making ultra-high-pressure materials research more accessible: Development of a clamp-type UHP-SPS prototype",
       "summary": "装置開発と現状、実験結果、本装置の有効性を紹介。",
+      "summaryEn": "An overview of equipment development, its current status, experimental results, and the effectiveness of the system.",
       "showInTopics": false,
-      "archives": ["research-record"],
+      "archives": [
+        "research-record"
+      ],
       "details": {
         "publicationType": "commentary",
-        "authors": ["森 嘉久", "鈴木 健吾"],
-        "venue": "Jpn. New Diamond Forum, 163号, vol.42, No.4, pp.59–60"
+        "authors": [
+          "森 嘉久",
+          "鈴木 健吾"
+        ],
+        "authorsEn": [
+          "Y. Mori",
+          "K. Suzuki"
+        ],
+        "venue": "Jpn. New Diamond Forum, 163号, vol.42, No.4, pp.59–60",
+        "venueEn": "Jpn. New Diamond Forum, No. 163, Vol. 42, No. 4, pp. 59–60"
       }
     },
     {
@@ -294,13 +396,23 @@
         "precision": "day"
       },
       "title": "超高圧SPS焼結装置の開発",
+      "titleEn": "Development of ultra-high-pressure SPS equipment",
       "summary": "焼結技術と高圧プロセスの融合について、理論と実装例を解説。",
+      "summaryEn": "An explanation of the integration of sintering technology and high-pressure processing, including theory and implementation examples.",
       "showInTopics": false,
-      "archives": ["research-record"],
+      "archives": [
+        "research-record"
+      ],
       "details": {
         "publicationType": "book-chapter",
-        "authors": ["森 嘉久"],
+        "authors": [
+          "森 嘉久"
+        ],
+        "authorsEn": [
+          "Y. Mori"
+        ],
         "venue": "『セラミックス・金属の焼結プロセスと高圧技術』（技術情報協会）",
+        "venueEn": "Sintering Processes and High-Pressure Technologies for Ceramics and Metals (Gijutsu Joho Kyokai; translated title)",
         "pages": "175–189"
       }
     },
@@ -312,16 +424,22 @@
         "precision": "day"
       },
       "title": "PSI・GAPファンド支援プログラム ステップ1",
+      "titleEn": "PSI GAP Fund Support Program, Step 1",
       "summary": "挑戦的材料合成を加速する次世代SPS装置の実装と事業化に取り組みます。",
+      "summaryEn": "Implementation and commercialization of next-generation SPS equipment to accelerate challenging materials synthesis.",
       "url": "https://psi-ecosystem.net/2025GAP-1",
       "showInTopics": false,
       "showInMilestones": true,
       "archives": [],
       "details": {
         "program": "スタートアップ・エコシステム共創プログラム",
+        "programEn": "Startup Ecosystem Co-Creation Program",
         "researchTheme": "挑戦的材料合成を加速する次世代SPS装置の実装と事業化",
+        "researchThemeEn": "Implementation and commercialization of next-generation SPS equipment to accelerate challenging materials synthesis",
         "period": "2025年11月–2026年10月",
+        "periodEn": "November 2025–October 2026",
         "funding": "500万円",
+        "fundingEn": "JPY 5 million",
         "projectImageUrl": "https://storage.googleapis.com/studio-cms-assets/projects/G3qb9PnNOJ/s-2573x1819_v-frms_webp_7279fd52-4798-483c-a6b6-c726144f3cfe.jpg"
       }
     },
@@ -333,24 +451,42 @@
         "precision": "day"
       },
       "title": "移動式の簡易高圧環境観察装置",
+      "titleEn": "Portable device for simple observation under high-pressure conditions",
       "showInTopics": false,
-      "archives": ["research-record"],
+      "archives": [
+        "research-record"
+      ],
       "details": {
-        "inventors": ["森 嘉久"],
-        "rightsHolders": ["株式会社シンテック"],
+        "inventors": [
+          "森 嘉久"
+        ],
+        "inventorsEn": [
+          "Yoshihisa Mori"
+        ],
+        "rightsHolders": [
+          "株式会社シンテック"
+        ],
+        "rightsHoldersEn": [
+          "Syntek (株式会社シンテック)"
+        ],
         "applicationNumber": "特願2009-192698",
+        "applicationNumberEn": "JP 2009-192698",
         "applicationDate": "2009-08-24",
         "patentNumber": "特許第4474604号",
+        "patentNumberEn": "Japanese Patent No. 4474604",
         "registrationDate": "2010-03-19",
         "publicationNumber": "特開2011-043445",
+        "publicationNumberEn": "JP 2011-043445 A",
         "publicationDate": "2011-03-03",
         "links": [
           {
             "label": "登録特許情報（researchmap）",
+            "labelEn": "Granted patent information (researchmap)",
             "url": "https://researchmap.jp/Yoshihisa_M/industrial_property_rights/5227513"
           },
           {
             "label": "公開特許情報（researchmap）",
+            "labelEn": "Published patent application information (researchmap)",
             "url": "https://researchmap.jp/Yoshihisa_M/industrial_property_rights/5227514"
           }
         ]
@@ -364,21 +500,44 @@
         "precision": "day"
       },
       "title": "アンビルセル、高圧発生装置、高圧焼結装置、放電プラズマ焼結装置及び放電プラズマ焼結方法",
+      "titleEn": "Anvil cell, high-pressure generating device, high-pressure sintering device, spark plasma sintering device, and spark plasma sintering method",
       "showInTopics": false,
       "showInMilestones": true,
-      "archives": ["research-record"],
+      "archives": [
+        "research-record"
+      ],
       "details": {
-        "inventors": ["森 嘉久", "福田 隆登", "鈴木 健吾"],
+        "inventors": [
+          "森 嘉久",
+          "福田 隆登",
+          "鈴木 健吾"
+        ],
+        "inventorsEn": [
+          "Yoshihisa Mori",
+          "Ryuto Fukuda",
+          "Kengo Suzuki"
+        ],
         "applicationNumber": "特願2025-047240",
+        "applicationNumberEn": "JP 2025-047240",
         "applicationDate": "2025-03-21",
         "pctApplicationNumber": "PCT/JP2026/010269",
         "pctApplicationDate": "2026-03-17",
-        "pctApplicants": ["スペースシードホールディングス株式会社", "森 嘉久"],
+        "pctApplicants": [
+          "スペースシードホールディングス株式会社",
+          "森 嘉久"
+        ],
+        "pctApplicantsEn": [
+          "Space Seed Holdings",
+          "Yoshihisa Mori"
+        ],
         "status": "国内出願・PCT国際出願",
+        "statusEn": "Japanese patent application and PCT international application",
         "note": "いずれも出願情報であり、特許登録済みを示すものではありません。",
+        "noteEn": "These are patent application records and do not indicate that a patent has been granted.",
         "links": [
           {
             "label": "国内出願に関する公表情報",
+            "labelEn": "Public announcement of the Japanese patent application",
             "url": "https://prtimes.jp/main/html/rd/p/000000038.000140650.html"
           }
         ]
