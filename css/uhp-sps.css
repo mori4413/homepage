@@ -737,3 +737,13 @@
     height: 1750px;
   }
 }
+/* Physical AIの将来構想図 */
+#development-platform .sps-platform-figure {
+  max-width: 600px;
+  margin-inline: auto;
+}
+/* Physical AIの将来構想図 */
+#future-vision .sps-platform-figure {
+  max-width: 600px;
+  margin-inline: auto;
+}
