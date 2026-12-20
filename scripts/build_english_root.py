@@ -236,6 +236,10 @@ def main() -> None:
     text = text.replace('<html lang="ja">', '<html lang="en">')
     text = text.replace('href="css/styles.css"', 'href="../css/styles.css"')
     text = text.replace('src="assets/', 'src="../assets/')
+    text = text.replace(
+        'src="../assets/images/diagram-summary-01.jpg"',
+        'src="../assets/images/en_diagram-summary-01.jpg"'
+    )
     text = text.replace('src="js/main.js"', 'src="../js/main.js"')
     text = text.replace('href="uhp-sps/"', 'href="../uhp-sps/en/index.html"')
     text = text.replace('href="uhp-sps/index.html', 'href="../uhp-sps/en/index.html')
